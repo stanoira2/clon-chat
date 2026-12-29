@@ -1,0 +1,13 @@
+.barra-lateral {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background-color: var(--color-panel);
+  border-right: 1px solid var(--color-borde);
+}
+
+.barra-lateral__titulo {
+  margin: 0;
+  padding: 16px;
+  font-size: 1.4rem;
+}
