@@ -1,0 +1,19 @@
+.estado {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-texto-suave);
+  font-size: 0.85rem;
+}
+
+.estado::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-offline);
+}
+
+.estado--online::before {
+  background-color: var(--color-online);
+}

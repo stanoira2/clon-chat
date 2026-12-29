@@ -11,3 +11,11 @@
   padding: 16px;
   font-size: 1.4rem;
 }
+
+.barra-lateral__lista {
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}

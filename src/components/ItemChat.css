@@ -1,0 +1,29 @@
+.item-chat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background-color: transparent;
+  color: inherit;
+  text-align: left;
+}
+
+.item-chat:hover {
+  background-color: var(--color-fondo);
+}
+
+.item-chat__datos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.item-chat__nombre {
+  overflow: hidden;
+  font-weight: bold;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
