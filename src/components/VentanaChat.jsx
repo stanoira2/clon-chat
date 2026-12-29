@@ -1,6 +1,7 @@
 import './VentanaChat.css'
 import Avatar from './Avatar.jsx'
 import Estado from './Estado.jsx'
+import Mensaje from './Mensaje.jsx'
 
 function VentanaChat({ chat }) {
   if (!chat) {
@@ -20,6 +21,16 @@ function VentanaChat({ chat }) {
           <Estado texto={chat.estado} />
         </div>
       </header>
+      <ul className="ventana-chat__mensajes">
+        {chat.mensajes.map((mensaje) => (
+          <Mensaje
+            key={mensaje.id}
+            texto={mensaje.texto}
+            autor={mensaje.autor}
+            hora={mensaje.hora}
+          />
+        ))}
+      </ul>
     </main>
   )
 }

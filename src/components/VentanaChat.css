@@ -31,3 +31,14 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+.ventana-chat__mensajes {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  list-style: none;
+}

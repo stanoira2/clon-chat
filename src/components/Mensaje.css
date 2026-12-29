@@ -1,0 +1,25 @@
+.mensaje {
+  align-self: flex-start;
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 14px 14px 14px 4px;
+  background-color: var(--color-panel);
+  overflow-wrap: anywhere;
+}
+
+.mensaje--usuario {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px 14px;
+  background-color: var(--color-principal);
+  color: #ffffff;
+}
+
+.mensaje__texto {
+  margin: 0 0 4px;
+  line-height: 1.4;
+}
+
+.mensaje__hora {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
