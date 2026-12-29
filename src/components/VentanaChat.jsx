@@ -1,9 +1,10 @@
 import './VentanaChat.css'
 import Avatar from './Avatar.jsx'
 import Estado from './Estado.jsx'
+import FormularioMensaje from './FormularioMensaje.jsx'
 import Mensaje from './Mensaje.jsx'
 
-function VentanaChat({ chat }) {
+function VentanaChat({ chat, onEnviar }) {
   if (!chat) {
     return (
       <main className="ventana-chat ventana-chat--vacia">
@@ -31,6 +32,7 @@ function VentanaChat({ chat }) {
           />
         ))}
       </ul>
+      <FormularioMensaje onEnviar={onEnviar} />
     </main>
   )
 }
