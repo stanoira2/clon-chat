@@ -1,6 +1,29 @@
+/* Móvil: se muestra un solo panel a la vez */
 .app {
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   height: 100vh;
   height: 100dvh;
+}
+
+.app .ventana-chat,
+.app--chat-abierto .barra-lateral {
+  display: none;
+}
+
+.app--chat-abierto .ventana-chat {
+  display: flex;
+}
+
+/* Pantallas grandes: los dos paneles, uno al lado del otro */
+@media (min-width: 768px) {
+  .app {
+    grid-template-columns: 320px minmax(0, 1fr);
+  }
+
+  .app .barra-lateral,
+  .app .ventana-chat {
+    display: flex;
+  }
 }

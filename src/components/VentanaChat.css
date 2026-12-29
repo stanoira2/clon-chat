@@ -42,3 +42,19 @@
   overflow-y: auto;
   list-style: none;
 }
+
+.ventana-chat__volver {
+  padding: 8px;
+  border: none;
+  background-color: transparent;
+  color: var(--color-principal);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+/* Con los dos paneles a la vista, el botón de volver no hace falta */
+@media (min-width: 768px) {
+  .ventana-chat__volver {
+    display: none;
+  }
+}

@@ -5,7 +5,7 @@ import Estado from './Estado.jsx'
 import FormularioMensaje from './FormularioMensaje.jsx'
 import Mensaje from './Mensaje.jsx'
 
-function VentanaChat({ chat, onEnviar }) {
+function VentanaChat({ chat, onEnviar, onVolver }) {
   const listaRef = useRef(null)
 
   // Baja hasta el último mensaje al abrir el chat y con cada mensaje nuevo
@@ -25,6 +25,14 @@ function VentanaChat({ chat, onEnviar }) {
   return (
     <main className="ventana-chat">
       <header className="ventana-chat__encabezado">
+        <button
+          type="button"
+          className="ventana-chat__volver"
+          aria-label="Volver a la lista de chats"
+          onClick={onVolver}
+        >
+          ←
+        </button>
         <Avatar nombre={chat.nombre} />
         <div className="ventana-chat__datos">
           <h2 className="ventana-chat__nombre">{chat.nombre}</h2>

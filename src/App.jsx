@@ -58,7 +58,7 @@ function App() {
   }
 
   return (
-    <div className="app">
+    <div className={chatActivo ? 'app app--chat-abierto' : 'app'}>
       <BarraLateral
         chats={chats}
         chatActivoId={chatActivoId}
@@ -66,7 +66,12 @@ function App() {
         onCrear={crearChat}
       />
       {/* La key reinicia la ventana al cambiar de chat, así no se arrastra un texto sin enviar */}
-      <VentanaChat key={chatActivoId} chat={chatActivo} onEnviar={enviarMensaje} />
+      <VentanaChat
+        key={chatActivoId}
+        chat={chatActivo}
+        onEnviar={enviarMensaje}
+        onVolver={() => setChatActivoId(null)}
+      />
     </div>
   )
 }
