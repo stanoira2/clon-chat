@@ -10,3 +10,24 @@
   justify-content: center;
   color: var(--color-texto-suave);
 }
+
+.ventana-chat__encabezado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: var(--color-panel);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.ventana-chat__datos {
+  min-width: 0;
+}
+
+.ventana-chat__nombre {
+  margin: 0 0 4px;
+  overflow: hidden;
+  font-size: 1.1rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

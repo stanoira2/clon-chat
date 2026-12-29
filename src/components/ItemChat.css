@@ -27,3 +27,8 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+.item-chat--activo,
+.item-chat--activo:hover {
+  background-color: var(--color-seleccion);
+}
