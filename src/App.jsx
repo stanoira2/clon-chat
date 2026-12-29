@@ -45,12 +45,25 @@ function App() {
     }, RETARDO_RESPUESTA)
   }
 
+  function crearChat(nombre) {
+    const chatNuevo = {
+      id: chats.length + 1,
+      nombre,
+      estado: 'online',
+      mensajes: [],
+    }
+
+    setChats((chatsPrevios) => [chatNuevo, ...chatsPrevios])
+    setChatActivoId(chatNuevo.id)
+  }
+
   return (
     <div className="app">
       <BarraLateral
         chats={chats}
         chatActivoId={chatActivoId}
         onSeleccionar={setChatActivoId}
+        onCrear={crearChat}
       />
       {/* La key reinicia la ventana al cambiar de chat, así no se arrastra un texto sin enviar */}
       <VentanaChat key={chatActivoId} chat={chatActivo} onEnviar={enviarMensaje} />
