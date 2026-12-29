@@ -3,6 +3,9 @@ import './App.css'
 import BarraLateral from './components/BarraLateral.jsx'
 import VentanaChat from './components/VentanaChat.jsx'
 import chatsIniciales from './data/chatsIniciales.js'
+import respuestas from './data/respuestas.js'
+
+const RETARDO_RESPUESTA = 1500
 
 function obtenerHora() {
   return new Date().toLocaleTimeString('es-AR', {
@@ -33,6 +36,13 @@ function App() {
 
   function enviarMensaje(texto) {
     agregarMensaje(chatActivoId, texto, 'usuario')
+
+    // chatActivoId conserva el valor del momento del envío: si el usuario
+    // cambia de chat antes de la respuesta, esta llega al chat correcto
+    const respuesta = respuestas[Math.floor(Math.random() * respuestas.length)]
+    setTimeout(() => {
+      agregarMensaje(chatActivoId, respuesta, 'app')
+    }, RETARDO_RESPUESTA)
   }
 
   return (
