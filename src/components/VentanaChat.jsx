@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import './VentanaChat.css'
 import Avatar from './Avatar.jsx'
 import Estado from './Estado.jsx'
@@ -5,6 +6,14 @@ import FormularioMensaje from './FormularioMensaje.jsx'
 import Mensaje from './Mensaje.jsx'
 
 function VentanaChat({ chat, onEnviar }) {
+  const listaRef = useRef(null)
+
+  // Baja hasta el último mensaje al abrir el chat y con cada mensaje nuevo
+  useEffect(() => {
+    const lista = listaRef.current
+    if (lista) lista.scrollTop = lista.scrollHeight
+  }, [chat?.mensajes])
+
   if (!chat) {
     return (
       <main className="ventana-chat ventana-chat--vacia">
@@ -22,7 +31,7 @@ function VentanaChat({ chat, onEnviar }) {
           <Estado texto={chat.estado} />
         </div>
       </header>
-      <ul className="ventana-chat__mensajes">
+      <ul className="ventana-chat__mensajes" ref={listaRef}>
         {chat.mensajes.map((mensaje) => (
           <Mensaje
             key={mensaje.id}
