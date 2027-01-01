@@ -11,6 +11,7 @@ Aplicación desplegada en Vercel: https://clon-chat-liard.vercel.app
 ## Funcionalidades
 
 - Lista de chats con avatar, nombre y estado (online, offline o última vez conectado).
+- Vista previa del último mensaje de cada chat en la lista.
 - Creación de chats nuevos.
 - Historial de mensajes independiente para cada chat.
 - Respuesta automática un segundo y medio después de cada mensaje. Si se cambia de chat antes de que llegue, aparece igual en la conversación correcta.

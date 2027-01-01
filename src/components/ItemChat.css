@@ -28,6 +28,14 @@
   white-space: nowrap;
 }
 
+.item-chat__ultimo {
+  overflow: hidden;
+  color: var(--color-texto-suave);
+  font-size: 0.85rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .item-chat--activo,
 .item-chat--activo:hover {
   background-color: var(--color-seleccion);
