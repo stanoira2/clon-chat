@@ -4,6 +4,10 @@
 
 Clon de una aplicación de chat hecho con **React**, **Vite** y **CSS nativo**. No es un sistema de mensajería real: las respuestas son automáticas y los datos se reinician al recargar la página.
 
+## Demo
+
+Aplicación desplegada en Vercel: https://clon-chat-liard.vercel.app
+
 ## Funcionalidades
 
 - Lista de chats con avatar, nombre y estado (online, offline o última vez conectado).
